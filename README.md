@@ -1,2 +1,1 @@
-# kontenAI
-Generator Konten AI
+
